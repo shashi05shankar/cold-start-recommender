@@ -1,0 +1,83 @@
+[
+  {
+    "n_factors": 64,
+    "ridge_alpha": 10.0,
+    "cold_item_hybrid_recall@10": 0.255645464987102,
+    "cold_item_hybrid_ndcg@10": 0.26047707439323564,
+    "cold_user_hybrid_recall@10": 0.418819655521783,
+    "warm_recall@10": 0.17636405594686252,
+    "item_projector_r2": 0.0857260674238205
+  },
+  {
+    "n_factors": 32,
+    "ridge_alpha": 10.0,
+    "cold_item_hybrid_recall@10": 0.2555258995650455,
+    "cold_item_hybrid_ndcg@10": 0.25726868453612073,
+    "cold_user_hybrid_recall@10": 0.4279044241810198,
+    "warm_recall@10": 0.20069381734994884,
+    "item_projector_r2": 0.10394926369190216
+  },
+  {
+    "n_factors": 128,
+    "ridge_alpha": 10.0,
+    "cold_item_hybrid_recall@10": 0.2526370295053569,
+    "cold_item_hybrid_ndcg@10": 0.25660196488467896,
+    "cold_user_hybrid_recall@10": 0.41900962512664636,
+    "warm_recall@10": 0.11777085465454618,
+    "item_projector_r2": 0.07322467118501663
+  },
+  {
+    "n_factors": 64,
+    "ridge_alpha": 1.0,
+    "cold_item_hybrid_recall@10": 0.2360555649701557,
+    "cold_item_hybrid_ndcg@10": 0.2413578954252903,
+    "cold_user_hybrid_recall@10": 0.40924518743667676,
+    "warm_recall@10": 0.17636405594686252,
+    "item_projector_r2": 0.19774577021598816
+  },
+  {
+    "n_factors": 32,
+    "ridge_alpha": 1.0,
+    "cold_item_hybrid_recall@10": 0.23401636257508146,
+    "cold_item_hybrid_ndcg@10": 0.24026053298031755,
+    "cold_user_hybrid_recall@10": 0.4215214454576156,
+    "warm_recall@10": 0.20069381734994884,
+    "item_projector_r2": 0.21904122829437256
+  },
+  {
+    "n_factors": 128,
+    "ridge_alpha": 1.0,
+    "cold_item_hybrid_recall@10": 0.22069893991602177,
+    "cold_item_hybrid_ndcg@10": 0.23160719754775275,
+    "cold_user_hybrid_recall@10": 0.4136904761904762,
+    "warm_recall@10": 0.11777085465454618,
+    "item_projector_r2": 0.1827673316001892
+  },
+  {
+    "n_factors": 32,
+    "ridge_alpha": 0.1,
+    "cold_item_hybrid_recall@10": 0.21303263100416125,
+    "cold_item_hybrid_ndcg@10": 0.22287484031808114,
+    "cold_user_hybrid_recall@10": 0.42285123269165814,
+    "warm_recall@10": 0.20069381734994884,
+    "item_projector_r2": 0.3068351149559021
+  },
+  {
+    "n_factors": 64,
+    "ridge_alpha": 0.1,
+    "cold_item_hybrid_recall@10": 0.20935905402097574,
+    "cold_item_hybrid_ndcg@10": 0.21872608788218917,
+    "cold_user_hybrid_recall@10": 0.40951114488348517,
+    "warm_recall@10": 0.17636405594686252,
+    "item_projector_r2": 0.28579992055892944
+  },
+  {
+    "n_factors": 128,
+    "ridge_alpha": 0.1,
+    "cold_item_hybrid_recall@10": 0.19803611440622118,
+    "cold_item_hybrid_ndcg@10": 0.20754169407284614,
+    "cold_user_hybrid_recall@10": 0.4126266464032422,
+    "warm_recall@10": 0.11777085465454618,
+    "item_projector_r2": 0.2708015441894531
+  }
+]

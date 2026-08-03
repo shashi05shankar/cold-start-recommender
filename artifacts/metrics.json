@@ -1,0 +1,61 @@
+{
+  "config": {
+    "n_factors": 32,
+    "k": 10,
+    "ridge_alpha": 10.0,
+    "seed": 42,
+    "text_model": "sentence-transformers/all-MiniLM-L6-v2"
+  },
+  "splits": {
+    "train_interactions": 50395,
+    "warm_test_interactions": 12097,
+    "cold_item_test_interactions": 26958,
+    "cold_user_test_interactions": 7275,
+    "warm_users": 849,
+    "warm_items": 1279,
+    "cold_users": 94,
+    "cold_items": 336
+  },
+  "projector_train_r2": {
+    "item_content_to_latent": 0.10394926369190216,
+    "user_demographics_to_latent": 0.04006531834602356
+  },
+  "metrics": {
+    "warm": {
+      "collaborative": {
+        "recall@10": 0.20069381734994884,
+        "ndcg@10": 0.17288043379591228,
+        "n_users_evaluated": 791
+      },
+      "hybrid": {
+        "recall@10": 0.20069381734994884,
+        "ndcg@10": 0.17288043379591228,
+        "n_users_evaluated": 791
+      }
+    },
+    "cold_item": {
+      "collaborative": {
+        "recall@10": 0.05601640023348208,
+        "ndcg@10": 0.05461141484989308,
+        "n_users_evaluated": 843
+      },
+      "hybrid": {
+        "recall@10": 0.2555258995650455,
+        "ndcg@10": 0.25726868453612073,
+        "n_users_evaluated": 843
+      }
+    },
+    "cold_user": {
+      "collaborative": {
+        "recall@10": 0.41299814251941913,
+        "ndcg@10": 0.435731827992456,
+        "n_users_evaluated": 94
+      },
+      "hybrid": {
+        "recall@10": 0.4279044241810198,
+        "ndcg@10": 0.4602339779241183,
+        "n_users_evaluated": 94
+      }
+    }
+  }
+}

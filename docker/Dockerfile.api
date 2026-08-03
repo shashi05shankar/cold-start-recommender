@@ -1,0 +1,25 @@
+FROM python:3.11-slim
+
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1
+
+WORKDIR /app
+
+COPY docker/requirements-serving.txt ./
+RUN pip install --no-cache-dir -r requirements-serving.txt
+
+COPY pyproject.toml README.md ./
+COPY src/ ./src/
+RUN pip install --no-cache-dir --no-deps -e .
+
+# Trained artifacts. Run `python -m coldstart_rec.train` before building.
+COPY artifacts/recommender.joblib artifacts/catalog.joblib artifacts/metrics.json ./artifacts/
+
+RUN useradd --create-home appuser && chown -R appuser /app
+USER appuser
+
+EXPOSE 8000
+HEALTHCHECK --interval=30s --timeout=5s --start-period=20s --retries=3 \
+    CMD python -c "import urllib.request;urllib.request.urlopen('http://localhost:8000/health')"
+
+CMD ["uvicorn", "coldstart_rec.api.main:app", "--host", "0.0.0.0", "--port", "8000"]
